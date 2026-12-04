@@ -1,0 +1,1 @@
+{"name":"eldoria-mesa","version":"1.0.0","description":"Mesa de RPG online (D&D 5e) - servidor WebSocket","main":"server.js","scripts":{"start":"node server.js"},"dependencies":{"ws":"^8.18.0"},"engines":{"node":">=18"}}
